@@ -3,6 +3,20 @@
     <channel>
         <title>Paragon</title>
         <item>
+            <title>0.3.1</title>
+            <pubDate>Wed, 02 Dec 2026 21:19:48 -0800</pubDate>
+            <sparkle:version>0.3.1</sparkle:version>
+            <sparkle:shortVersionString>0.3.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>10.13</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <enclosure url="https://github.com/colorandlight/paragon-releases/releases/download/v0.3.1/Paragon-0.3.1.dmg" length="50611018" type="application/octet-stream" sparkle:edSignature="Ct+ftun8eEL6XeCM+M6jltZSOT+iujeZSYIjfQ0XMN3cMwp4xlaCRpQNhRf6u9sCTqgccpMgPohgtxWGoXWeCQ=="/>
+            <sparkle:deltas>
+                <enclosure url="https://raw.githubusercontent.com/colorandlight/paragon-releases/main/Paragon0.3.1-0.3.0.delta" sparkle:deltaFrom="0.3.0" length="1282018" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="Z0Me4s4De8OFOk3wHqFzcvqSYNL6FhsYKWQtCtwnbCmySpcC+c4TNrtC3uvFV9KNYwsFVlDMkvH01cg8SqpKDA=="/>
+                <enclosure url="https://raw.githubusercontent.com/colorandlight/paragon-releases/main/Paragon0.3.1-0.2.2.delta" sparkle:deltaFrom="0.2.2" length="2375470" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="n2yETUtp8M40dSHOOCgFLKaB+h2qAo/db0J63MQC09JNukqL8DuoPBAc1BYuijVhSxSsh/FP7xrCFxmfkpJSCw=="/>
+                <enclosure url="https://raw.githubusercontent.com/colorandlight/paragon-releases/main/Paragon0.3.1-0.2.1.delta" sparkle:deltaFrom="0.2.1" length="2412222" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="b/M/RyaHfug4JOTmzwX3NFlLDtCZmRw4vPPoBXRaE3tGsjdDszt9p/d7BsSMIIIbfLOU4xxCthrGl3gQx08bCw=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
             <title>0.3.0</title>
             <pubDate>Thu, 12 Nov 2026 20:36:59 -0800</pubDate>
             <sparkle:version>0.3.0</sparkle:version>
@@ -27,19 +41,6 @@
                 <enclosure url="https://raw.githubusercontent.com/colorandlight/paragon-releases/main/Paragon0.2.2-0.2.1.delta" sparkle:deltaFrom="0.2.1" length="348702" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="9CoAFwnSYendedTjCtMJCNrfv/0CuB7EuNXoq724ymcVK0RDtiYoqimxEGathYdbKuXwRBKxbfhYwFaMKxYpCA=="/>
                 <enclosure url="https://raw.githubusercontent.com/colorandlight/paragon-releases/main/Paragon0.2.2-0.2.0.delta" sparkle:deltaFrom="0.2.0" length="1170514" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="/yl4ieALE4XdAJKlm2rrGYxza0OZa0CfgqVUZd16rzezUenqbKtr0w/KYNwMaPF2zDwBxc782c08AMWs3HKeCw=="/>
                 <enclosure url="https://raw.githubusercontent.com/colorandlight/paragon-releases/main/Paragon0.2.2-0.1.1.delta" sparkle:deltaFrom="0.1.1" length="1190050" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="R6x27Rfb/t3hCQjfhuh7sO8HsExo9u017iJs8TnkjwZvGHybV3PVVttbNSFDA5CsDoixlO9w9MJ3zPGeopcuAg=="/>
-            </sparkle:deltas>
-        </item>
-        <item>
-            <title>0.2.1</title>
-            <pubDate>Mon, 31 Aug 2026 12:19:31 -0700</pubDate>
-            <sparkle:version>0.2.1</sparkle:version>
-            <sparkle:shortVersionString>0.2.1</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>10.13</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <enclosure url="https://github.com/colorandlight/paragon-releases/releases/download/v0.2.1/Paragon-0.2.1.dmg" length="49002205" type="application/octet-stream" sparkle:edSignature="xLEw/hckKylqlsBzR3F4wVEs16MKusZG24AchOQeIvoSl/HSN2RMEfM3w9n3EW+PjxVbFV8KnKPq6fApZKxvCQ=="/>
-            <sparkle:deltas>
-                <enclosure url="https://colorandlight.github.io/paragon-releases/Paragon0.2.1-0.2.0.delta" sparkle:deltaFrom="0.2.0" length="907662" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="nBpeTqshjRs6SRRZCzHifpGjEF5K1t97vjrDRB/fljfyLGrmBYbiRMZ6bbfzQ43wBQJOYKyhYfxkNt1UlNxYBA=="/>
-                <enclosure url="https://colorandlight.github.io/paragon-releases/Paragon0.2.1-0.1.1.delta" sparkle:deltaFrom="0.1.1" length="1089650" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="DcmyFdGav/b0lHoqI+4zVoxq1FRAEAmS6rmHhTU+Cd9VObTSkO/vRK0nZrI9KTys7vAZ4y+dtH+vnoyIQVvmAw=="/>
             </sparkle:deltas>
         </item>
     </channel>
